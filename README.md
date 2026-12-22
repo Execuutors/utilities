@@ -4,7 +4,7 @@
 
 Built for **QA engineers, SDETs, production support teams, and data ops analysts** who need a fast, zero-dependency alternative to slow collection runners or throwaway scripts.
 
-👉 **[Download Free 2-Row Trial / Get Pro License on Gumroad](https://gumroad.com)**  
+👉 **[Download Free 2-Row Trial / Get Pro License on Gumroad](https://frenzybold.gumroad.com/l/excel-api-runner)**  
 *(Early Adopter Offer: Use code `LAUNCH50` at checkout for 50% off — limited to the first 5 buyers)*
 
 ---
