@@ -1,0 +1,11 @@
+{
+	"domain":"postman-echo.com",
+	"updateSegmentData":"/post",
+	"logLevel" : "DEBUG",
+	"concurrency":10,
+	"httpMethod":"POST",
+	"sheetName":"mappedData",
+	"licenseKey":""
+}
+
+
