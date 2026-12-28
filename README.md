@@ -1,4 +1,4 @@
-
+<meta name="google-site-verification" content="q8y53UyzjGnWBN3jqDhidknQTYjHT0AAQ65FpOR5jAU" />
 Excel-to-API Bulk Runner & Data Patcher (1–50 Concurrency CLI)
 
 Push, replay, and patch thousands of Excel rows (.xls / .xlsx) against any REST API (GET, PUT, POST, PATCH, DELETE) in seconds—100% locally on Windows.
